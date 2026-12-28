@@ -37,9 +37,9 @@
     "branch" : "main",
     "commit" : 
     {
-      "date" : "2026-09-21 13:22:33 -0700",
-      "hash" : "611c6162cbc4ac2020a2f91c7cfa4f3abf9bbb60",
-      "title" : "Bump the actions group with 3 updates (#7628)"
+      "date" : "2026-12-28 11:52:25 -0700",
+      "hash" : "c184a0aa7339f34552864ca8adcd1b9b5191e9ea",
+      "title" : "Bump https://github.com/astral-sh/ruff-pre-commit from v0.16.4 to 0.17.8 in the pre-commit group across 1 directory (#7619)"
     }
   },
   "type" : "branch",
